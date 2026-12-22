@@ -8,8 +8,8 @@
   :root { color-scheme: dark; }
   body { margin: 0; background: #0A0A0D; color: #F4EFE6; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
   main { max-width: 680px; margin: 0 auto; padding: 56px 24px 80px; }
-  .logo { font: italic 700 40px Georgia, serif; margin: 0 0 4px; }
-  .logo span { color: #FF5A36; }
+  .logo { font: 500 28px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; letter-spacing: .22em; margin: 0 0 4px; }
+  .logo span { color: #B9A2FF; }
   h1 { font: 400 30px Georgia, serif; margin: 0 0 6px; }
   h2 { font-size: 18px; margin: 36px 0 8px; }
   p, li { color: #D9D4CC; }
@@ -20,9 +20,9 @@
 </head>
 <body>
 <main>
-  <p class="logo">aura<span>.</span></p>
+  <p class="logo">AURA</p>
   <h1>Политика конфиденциальности</h1>
-  <p class="muted">Действует с 22 декабря 2026 года · <a href="#en" style="color:#8E8B96">English</a></p>
+  <p class="muted">Действует с 23 декабря 2026 года · <a href="#en" style="color:#8E8B96">English</a></p>
 
   <p>В AURA нет рекламы, аналитики и отслеживания в других приложениях и на сайтах. Мы собираем только то, без чего соцсеть не работает, и не продаём данные.</p>
 
@@ -56,8 +56,10 @@
   <h2>Музыка</h2>
   <p>Поиск песен выполняется через открытый поиск Apple iTunes Search: Apple получает текст запроса. Отрывки и обложки загружаются с серверов Apple. В публикации или истории сохраняются название песни, исполнитель и ссылки на Apple Music.</p>
 
+  <h2>Маски</h2>
+  <p>Лицо для масок находит сам телефон, на сервер данные о нём не отправляются и нигде не сохраняются.</p>
   <h2>Распознавание фото</h2>
-  <p>Когда вы нажимаете лупу или касаетесь предмета на фото, уменьшенная копия фото, а при касании ещё и его фрагмент, отправляется через наш сервер в ИИ-сервис Anthropic (Claude, США). Так могут распознать и ваше фото те, кому оно видно. У нас фото при этом не сохраняется; в журнале остаются названия найденных предметов и начало номера аккаунта, а также счётчик запросов за день. Мы даём ИИ указание не узнавать и не описывать людей. Anthropic обрабатывает фото по своим правилам и может временно хранить запросы. Если ИИ недоступен, распознавание выполняется на самом телефоне.</p>
+  <p>Только если вы разрешили: когда вы нажимаете лупу или касаетесь предмета на фото, уменьшенная копия фото, а при касании ещё и его фрагмент, вместе с названиями брендов, которые отметил автор, отправляется через наш сервер в ИИ-сервис Anthropic (Claude, США). Так могут распознать и ваше фото те, кому оно видно. У нас фото при этом не сохраняется; в журнале остаются названия найденных предметов и начало номера аккаунта, а также счётчик запросов за день. Мы даём ИИ указание не узнавать и не описывать людей. Anthropic обрабатывает фото по своим правилам и может временно хранить запросы. Если вы не разрешили отправку или ИИ недоступен, распознавание выполняется на самом телефоне. Разрешение можно изменить в настройках.</p>
 
   <h2>Поиск рецептов, вещей и мест</h2>
   <p>Когда вы сами нажимаете кнопку поиска, рецепта, места или магазина, открывается выбранный сайт (Google, Яндекс, сайт с рецептами) или Apple Maps и получает текст запроса, например название блюда, а с карты заведений — ещё и место на карте. Дальше действуют правила этого сервиса.</p>
@@ -72,7 +74,7 @@
   <p>Жалобы видим только мы. К жалобе на комментарий или сообщение прикладывается копия его текста, поэтому мы сможем его прочитать.</p>
 
   <h2>Где хранятся данные</h2>
-  <p>Аккаунты, публикации и сообщения хранятся на серверах Supabase в Европе (Ирландия). Звонки идут через наш сервер в Нидерландах. Отдельные данные, описанные выше, обрабатывают Apple и Anthropic, в том числе в США. Как у любого интернет-сервиса, серверы временно записывают IP-адрес, время и тип запроса.</p>
+  <p>Аккаунты, публикации и сообщения хранятся на серверах Supabase в Европе (Ирландия). Звонки идут через наш сервер в Нидерландах. Отдельные данные, описанные выше, обрабатывают Apple и Anthropic, в том числе в США. Как у любого интернет-сервиса, серверы временно записывают IP-адрес, время и адрес запроса, в том числе текст поиска людей.</p>
 
   <h2>Удаление данных</h2>
   <p>Профиль → ☰ → Настройки → «Удалить аккаунт» стирает аккаунт, профиль, публикации, истории, фото, видео, комментарии, лайки, подписки, сохранённое, оценки мест, список звонков и всю вашу переписку — у собеседников она тоже исчезнет. Короткие технические журналы и резервные копии удаляются позже, по срокам хранения. Копии файлов могут ещё некоторое время оставаться в сети доставки и на телефонах тех, кто их открывал. Сохранённое другими вне AURA мы удалить не можем. Если вы удалили аккаунт в версии до 1.1 (81), напишите нам — мы проверим, что не осталось дополнительных фото из каруселей.</p>
@@ -84,7 +86,7 @@
   <p>AURA не предназначена для детей младше 13 лет.</p>
 
   <h2>Контакты</h2>
-  <p>Вопросы о данных и запросы на их удаление: <a href="mailto:7785610@gmail.com" style="color:#FF5A36">7785610@gmail.com</a></p>
+  <p>Вопросы о данных и запросы на их удаление: <a href="mailto:7785610@gmail.com" style="color:#B9A2FF">7785610@gmail.com</a></p>
 
   <h2>Изменения</h2>
   <p>Если политика изменится, мы обновим эту страницу и дату вверху.</p>
@@ -93,7 +95,7 @@
 
   <h1 id="en" lang="en">Privacy Policy</h1>
   <div lang="en">
-  <p class="muted">Effective December 22, 2026</p>
+  <p class="muted">Effective December 23, 2026</p>
 
   <p>AURA has no ads, no analytics and no tracking across other apps or websites. We collect only what a social network needs to work, and we do not sell data.</p>
 
@@ -104,7 +106,7 @@
   <p>Comments, reactions, dislikes, reposts, follows and follow requests, people tagged in photos and stories, story views, gifted rings, your status, saved posts and folders. We also store time-capsule posts, a post’s place, song, brands and mood, and message read status.</p>
 
   <h2>What others see</h2>
-  <p>Your username, name, photo, bio, status, aura colour, gifted rings and follows are visible to AURA users. If your profile is private, new followers need your approval, and only followers see your posts, stories, highlights and reposts. Your likes and comments on other people’s posts are visible to anyone who can see that post. Photos and videos are stored at long random addresses: anyone who has the direct link to a file can open it. Dislikes, saved items and folders are not shown to others. Others cannot see your email, password or block list.</p>
+  <p>Your username, name, photo, bio, status, aura color, gifted rings and follows are visible to AURA users. If your profile is private, new followers need your approval, and only followers see your posts, stories, highlights and reposts. Your likes and comments on other people’s posts are visible to anyone who can see that post. Photos and videos are stored at long random addresses: anyone who has the direct link to a file can open it. Dislikes, saved items and folders are not shown to others. Others cannot see your email, password or block list.</p>
 
   <h2>Photos and videos</h2>
   <p>The app sees only the pictures and videos you choose or take. It does not read your whole library. Videos may be compressed on your phone before upload. Starting with version 1.1 (81), the location recorded by the camera is removed from videos; it may remain in videos uploaded earlier — you can delete those posts.</p>
@@ -127,8 +129,10 @@
   <h2>Music</h2>
   <p>Song search uses Apple’s public iTunes Search: Apple receives the search text. Previews and artwork load from Apple’s servers. A post or story keeps the song title, artist and Apple Music links.</p>
 
+  <h2>Masks</h2>
+  <p>Your phone itself finds the face for masks; face data is not sent to our server or saved anywhere.</p>
   <h2>Photo recognition</h2>
-  <p>When you tap the magnifier or an object in a photo, a reduced copy of the photo and, when you tap an object, a fragment of it are sent through our server to Anthropic’s AI service (Claude, USA). People who can see your photo can do this too. We do not store the photo; our log keeps the names of the items found and the beginning of the account ID, plus a daily request count. We instruct the AI not to identify or describe people. Anthropic processes the photo under its own terms and may keep requests temporarily. If the AI is unavailable, recognition runs on the phone itself.</p>
+  <p>Only if you have allowed it: when you tap the magnifier or an object in a photo, a reduced copy of the photo and, when you tap an object, a fragment of it, together with the brand names tagged by the author, are sent through our server to Anthropic’s AI service (Claude, USA). People who can see your photo can do this too. We do not store the photo; our log keeps the names of the items found and the beginning of the account ID, plus a daily request count. We instruct the AI not to identify or describe people. Anthropic processes the photo under its own terms and may keep requests temporarily. If you have not allowed this or the AI is unavailable, recognition runs on the phone itself. You can change your choice in Settings.</p>
 
   <h2>Searching for recipes, items and places</h2>
   <p>When you tap a search, recipe, place or shop button, the chosen site (Google, Yandex, a recipe site) or Apple Maps opens and receives the search text, such as the name of a dish; from the map of places, Apple Maps also receives the map location. That service’s own rules then apply.</p>
@@ -143,7 +147,7 @@
   <p>Only we see reports. A report on a comment or message includes a copy of its text, so we can read it.</p>
 
   <h2>Where data is stored</h2>
-  <p>Accounts, posts and messages are stored on Supabase servers in Europe (Ireland). Calls go through our server in the Netherlands. Some data described above is processed by Apple and Anthropic, including in the United States. Like any internet service, servers temporarily record the IP address, time and type of request.</p>
+  <p>Accounts, posts and messages are stored on Supabase servers in Europe (Ireland). Calls go through our server in the Netherlands. Some data described above is processed by Apple and Anthropic, including in the United States. Like any internet service, servers temporarily record the IP address, time and request address, including the text you type to find people.</p>
 
   <h2>Deleting your data</h2>
   <p>Profile → ☰ → Settings → “Delete account” erases your account, profile, posts, stories, photos, videos, comments, likes, follows, saved items, place ratings, call list and all your messages — they disappear for the other person too. Short technical logs and backups are removed later, when their retention period ends. Copies of files may remain for some time in the delivery network and on phones that opened them. We cannot delete what others saved outside AURA. If you deleted your account in a version before 1.1 (81), write to us and we will check that no extra carousel photos remain.</p>
@@ -155,7 +159,7 @@
   <p>AURA is not intended for children under 13.</p>
 
   <h2>Contact</h2>
-  <p>Questions about your data and deletion requests: <a href="mailto:7785610@gmail.com" style="color:#FF5A36">7785610@gmail.com</a></p>
+  <p>Questions about your data and deletion requests: <a href="mailto:7785610@gmail.com" style="color:#B9A2FF">7785610@gmail.com</a></p>
 
   <h2>Changes</h2>
   <p>If this policy changes, we will update this page and the date at the top.</p>
